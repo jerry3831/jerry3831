@@ -15,7 +15,7 @@
 
 - 📫 Reach me through **jerryavenz@gmail.com**
 
-- ⚡ Fun fact: **Game theory is more agonizing than noobs think**
+- ⚡ Reminder : **Input alone doesn't teach, output does.**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
