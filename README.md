@@ -3,20 +3,6 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=jerry3831&label=Profile%20views&color=0e75b6&style=flat" alt="jerry3831" /> </p>
 
-- 🔭 I’m currently working on [project Neamble (a gambling probabilities model)](https://github.com/jerry3831/Neamble)
-
-- 🌱 I’m currently learning **Theoretical Deep Learning, Advanced Probability Theory**
-
-- 👯 I’m looking to collaborate on [lichess chess engine](https://github.com/lichess-bot-devs/lichess-bot)
-
-- 🤝 I’m looking for help with [Neamble](https://github.com/jerry3831/Neamble)
-
-- 💬 Ask me about **C, Python, Java, Streamlit, Machine Learning**
-
-- 📫 Reach me through **jerryavenz@gmail.com**
-
-- ⚡ Reminder : **Input alone doesn't teach, output does.**
-
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://kaggle.com/jerryavenz" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="jerryavenz" height="30" width="40" /></a>
@@ -24,7 +10,6 @@
 <a href="https://instagram.com/jerryavenz" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="jerryavenz" height="30" width="40" /></a>
 <a href="https://medium.com/jerry3831" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="jerry3831" height="30" width="40" /></a>
 <a href="https://www.hackerrank.com/jerry3831" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="jerry3831" height="30" width="40" /></a>
-<a href="https://codeforces.com/profile/codebumba" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="codebumba" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
