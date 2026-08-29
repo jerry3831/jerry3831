@@ -1,22 +1,123 @@
-<h1 align="center">Hi 👋, I'm Jerry</h1>
-<h3 align="center">An etnthusiastic data scientist from Malawi</h3>
+<div align="center">
+  
+# 👋 Hi, I'm Jerry Avenz
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=jerry3831&label=Profile%20views&color=0e75b6&style=flat" alt="jerry3831" /> </p>
+### 🚀 Data Scientist | ML Enthusiast | Full-Stack Developer
+### 🇲🇼 From Malawi | Passionate about AI & Data-Driven Solutions
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://kaggle.com/jerryavenz" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="jerryavenz" height="30" width="40" /></a>
-<a href="https://fb.com/jerryavenz" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="jerryavenz" height="30" width="40" /></a>
-<a href="https://instagram.com/jerryavenz" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="jerryavenz" height="30" width="40" /></a>
-<a href="https://medium.com/jerry3831" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="jerry3831" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/jerry3831" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="jerry3831" height="30" width="40" /></a>
-</p>
+---
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+</div>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=jerry3831&show_icons=true&locale=en&layout=compact" alt="jerry3831" /></p>
+## 💫 About Me
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=jerry3831&show_icons=true&locale=en" alt="jerry3831" /></p>
+I'm an enthusiastic data scientist and developer passionate about leveraging **machine learning**, **artificial intelligence**, and **data science** to solve real-world problems. With a diverse tech stack spanning Python, R, C, JavaScript, and more, I enjoy building end-to-end solutions—from data preprocessing to production deployment.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=jerry3831&" alt="jerry3831" /></p>
+My journey includes:
+- 🧠 **Deep expertise** in machine learning pipelines, neural networks, and predictive modeling
+- 🛠️ **Full-stack development** with Python, Django, Node.js, and web technologies
+- 📊 **Data analysis & visualization** using modern tools and libraries
+- 🎯 **Problem-solving** across domains—from credit risk prediction to sports analytics
+- 📚 **Continuous learning** through open-source contributions and community projects
+
+---
+
+## 🛠️ Tech Stack & Skills
+
+**Data Science & ML:**
+- ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+- ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
+- ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
+- ![Jupyter](https://img.shields.io/badge/Jupyter-F37726?style=flat&logo=jupyter&logoColor=white)
+- ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+- ![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white)
+
+**Web Development:**
+- ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+- ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
+- ![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
+- ![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=flat&logo=bootstrap&logoColor=white)
+
+**Programming Languages:**
+- ![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=white)
+- ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
+- ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
+- ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
+
+---
+
+## 🎯 Featured Projects
+
+### 🤖 Machine Learning & AI
+- **[semi-supervised-learning-framework-for-credit-risk-prediction](https://github.com/jerry3831/semi-supervised-learning-framework-for-credit-risk-prediction)** - Improving credit risk prediction using advanced ML techniques
+- **[Deep-Learning-Basics](https://github.com/jerry3831/Deep-Learning-Basics)** - Comprehensive deep learning tutorials with practical examples
+- **[ML-Pipelines-Using-Sklearn](https://github.com/jerry3831/ML-Pipelines-Using-Sklearn)** - Building production-ready ML pipelines with scikit-learn
+- **[the-true-power-of-unsupervised-learning-algorithms-working-with-mid-dimentialnal-hospital-data](https://github.com/jerry3831/the-true-power-of-unsupervised-learning-algorithms-working-with-mid-dimentialnal-hospital-data)** - Hospital data analysis using unsupervised learning
+
+### ⚽ Sports Analytics & Predictions
+- **[Neamble](https://github.com/jerry3831/Neamble)** - Soccer match outcome prediction based on historical statistics
+- **[statsbombpy-essential-project_NEAMBLE](https://github.com/jerry3831/statsbombpy-essential-project_NEAMBLE)** - Streaming StatsBomb data for sports analytics
+- **[R-foundations-using-statsbombpy](https://github.com/jerry3831/R-foundations-using-statsbombpy)** - Sports data analysis with R and StatsBomb
+
+### 🌐 Web Applications
+- **[Integrating-a-Machine-Learning-Model-into-a-Web-app](https://github.com/jerry3831/Integrating-a-Machine-Learning-Model-into-a-Web-app)** - Production ML model deployment in web apps
+- **[mzweather](https://github.com/jerry3831/mzweather)** - Weather application built with Node.js and APIs
+- **[around-the-globe-malawian-news-application](https://github.com/jerry3831/around-the-globe-malawian-news-application)** - News aggregation application
+- **[NO-PEAK-KEYS](https://github.com/jerry3831/NO-PEAK-KEYS)** - Speed typing test application
+
+### 📚 Learning & Tutorials
+- **[Python-and-Django-Full-Stack-Web-Developer-Bootcamp](https://github.com/jerry3831/Python-and-Django-Full-Stack-Web-Developer-Bootcamp)** - Full-stack development resources
+- **[Object-Oriented-Programming-in-Python](https://github.com/jerry3831/Object-Oriented-Programming-in-Python)** - OOP concepts with real-world examples
+- **[2025-race-to-Ai](https://github.com/jerry3831/2025-race-to-Ai)** - Python basics for beginners
+- **[TensorFlow-Examples-for-beginers](https://github.com/jerry3831/TensorFlow-Examples-for-beginers)** - TensorFlow tutorials for beginners
+
+---
+
+## 📊 GitHub Activity & Stats
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=jerry3831&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs?username=jerry3831&show_icons=true&theme=tokyonight&hide_border=true&layout=compact&count_private=true)
+
+![Streak Stats](https://github-readme-streak-stats.herokuapp.com/?user=jerry3831&theme=tokyonight&hide_border=true)
+
+</div>
+
+---
+
+## 🌟 Interests & Focus Areas
+
+- 🔬 **Machine Learning & Deep Learning** - Neural networks, computer vision, NLP
+- 📈 **Predictive Modeling** - Classification, regression, time-series forecasting
+- 🎮 **Sports Analytics** - Data-driven insights and match predictions
+- 🌍 **Data-Driven Applications** - Building products that solve real-world problems
+- 🤝 **Open Source** - Contributing to and learning from the community
+- 📱 **Full-Stack Development** - End-to-end application development
+
+---
+
+## 🔗 Connect With Me
+
+<div align="left">
+
+[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=flat&logo=kaggle&logoColor=white)](https://kaggle.com/jerryavenz)
+[![Medium](https://img.shields.io/badge/Medium-000000?style=flat&logo=medium&logoColor=white)](https://medium.com/jerry3831)
+[![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=flat&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/jerry3831)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=flat&logo=facebook&logoColor=white)](https://fb.com/jerryavenz)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white)](https://instagram.com/jerryavenz)
+
+</div>
+
+---
+
+<div align="center">
+
+### 💬 "Data is the new oil, but insights are the fuel for innovation."
+
+**Feel free to explore my repositories, collaborate on projects, or reach out for discussions about data science, machine learning, and software development!**
+
+![Profile Views](https://komarev.com/ghpvc/?username=jerry3831&label=Profile%20Views&color=0e75b6&style=flat)
+
+</div>
