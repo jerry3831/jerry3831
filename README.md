@@ -1,9 +1,9 @@
 <div align="center">
   
-# Hi, I'm Jerry Avenz
+# Hi, I'm Jerry Nkosi
 
-### Data Scientist | ML Enthusiast | Full-Stack Developer
-### From Malawi | Passionate about AI & Data-Driven Solutions
+### Data Scientist | AI Enthusiast | Software Engineer in training
+### From Malawi | Passionate about AI, Data-Driven Solutions, & Mathematical Computing
 
 ---
 
@@ -11,11 +11,11 @@
 
 ## About Me
 
-I'm an enthusiastic data scientist and developer passionate about leveraging **machine learning**, **artificial intelligence**, and **data science** to solve real-world problems. With a diverse tech stack and proven expertise, I create impactful solutions that drive business value.
+I'm an enthusiastic data scientist passionate about leveraging **machine learning**, **artificial intelligence**, and **data science** to solve real-world problems. With a diverse tech stack and proven expertise, I create impactful solutions that drive business value.
 
 My journey includes:
 - **Deep expertise** in machine learning pipelines, neural networks, and predictive modeling
-- **Full-stack development** with Python, Django, Node.js, and web technologies
+- **Full-stack development** with Python, PHP, Node.js, and Vue
 - **Data analysis & visualization** using modern tools and libraries
 - **Problem-solving** across domains—from credit risk prediction to sports analytics
 - **Continuous learning** through open-source contributions and community projects
