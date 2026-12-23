@@ -1,4 +1,3 @@
-
 import json
 import os
 import urllib.request
@@ -147,7 +146,7 @@ def generate_svg(totals, repository_count):
         f'font-size="19" font-weight="bold" '
         f'font-family="Arial">Top Languages</text>',
         f'<text x="24" y="56" fill="{MUTED}" '
-        f'font-size="8" font-family="Arial">'
+        f'font-size="8" font-family="Arial"></text>'
     ]
 
     for index, (language, byte_count) in enumerate(ranked):
