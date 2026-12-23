@@ -86,9 +86,13 @@ I'm a **data scientist** and **software developer** based in Malawi, passionate 
   </table>
 
 <!-- Top Languages -->
-<a href="https://github.com/jerry3831">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jerry3831&layout=compact&langs_count=8&hide_border=true&bg_color=0d0a14&title_color=c084fc&text_color=e9d5ff&border_radius=8" alt="Top Languages" />
-</a>
+  <a href="https://github.com/jerry3831">
+    <img
+      src="./assets/top-languages.svg"
+      width="100%"
+      alt="Top Languages Across Repos"
+    />
+  </a>
 
 </div>
 
