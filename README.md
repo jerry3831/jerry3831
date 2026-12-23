@@ -88,7 +88,7 @@ I'm a **data scientist** and **software developer** based in Malawi, passionate 
 <!-- Top Languages -->
   <a href="https://github.com/jerry3831">
     <img
-      src="./assets/top-languages.svg"
+      src="https://raw.githubusercontent.com/jerry3831/jerry3831/main/assets/top-languages.svg"
       width="100%"
       alt="Top Languages Across Repos"
     />
