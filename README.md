@@ -70,21 +70,20 @@ I'm a **data scientist** and **software developer** based in Malawi, passionate 
 
 <div align="center">
 
-<!-- Dark Background + Purple Palette Activity Graph -->
-<a href="https://github.com/jerry3831">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=jerry3831&bg_color=0d0a14&color=e9d5ff&line=a855f7&point=c084fc&area=true&area_color=581c87&hide_border=true&radius=8" width="100%" alt="" />
-</a>
-
-
-<!-- Side-by-Side Stats & Streak -->
-<a href="https://github.com/jerry3831">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=jerry3831&show_icons=true&count_private=true&hide_border=true&bg_color=0d0a14&title_color=c084fc&icon_color=a855f7&text_color=e9d5ff&border_radius=8" alt="GitHub Stats" />
-</a>
-<a href="https://github.com/jerry3831">
-  <img height="175" src="https://streak-stats.demolab.com?user=jerry3831&hide_border=true&background=0d0a14&ring=a855f7&fire=c084fc&currStreakLabel=e9d5ff&sideLabels=e9d5ff&currStreakNum=f3e8ff&sideNums=f3e8ff&dates=a78bfa&border_radius=8" alt="GitHub Streak" />
-</a>
-
-<br/>
+  <table>
+    <tr>
+      <td width="50%" align="center">
+        <a href="https://github.com/jerry3831">
+          <img src="https://github-readme-stats.vercel.app/api?username=jerry3831&show_icons=true&count_private=true&hide_border=true&bg_color=0d0a14&title_color=c084fc&icon_color=a855f7&text_color=e9d5ff&border_radius=8" width="100%" alt="GitHub Stats" />
+        </a>
+      </td>
+      <td width="50%" align="center">
+        <a href="https://github.com/jerry3831">
+          <img src="https://streak-stats.demolab.com?user=jerry3831&hide_border=true&background=0d0a14&ring=a855f7&fire=c084fc&currStreakLabel=e9d5ff&sideLabels=e9d5ff&currStreakNum=f3e8ff&sideNums=f3e8ff&dates=a78bfa&border_radius=8" width="100%" alt="GitHub Streak" />
+        </a>
+      </td>
+    </tr>
+  </table>
 
 <!-- Top Languages -->
 <a href="https://github.com/jerry3831">
