@@ -134,8 +134,8 @@ def generate_svg(totals, repository_count):
     total_bytes = sum(totals.values())
 
     width = 520
-    row_height = 48
-    height = 105 + len(ranked) * row_height
+    row_height = 30
+    height = 65 + len(ranked) * row_height
 
     elements = [
         f'<svg xmlns="http://www.w3.org/2000/svg" '
@@ -143,7 +143,7 @@ def generate_svg(totals, repository_count):
         f'viewBox="0 0 {width} {height}">',
         f'<rect width="100%" height="100%" rx="12" fill="{BACKGROUND}"/>',
         f'<text x="24" y="34" fill="{ACCENT}" '
-        f'font-size="19" font-weight="bold" '
+        f'font-size="14" font-weight="bold" '
         f'font-family="Arial">Top Languages</text>',
         f'<text x="24" y="56" fill="{MUTED}" '
         f'font-size="8" font-family="Arial"></text>'
@@ -151,21 +151,21 @@ def generate_svg(totals, repository_count):
 
     for index, (language, byte_count) in enumerate(ranked):
         percentage = byte_count / total_bytes * 100
-        y = 91 + index * row_height
+        y = 76 + index * row_height
 
         color = COLORS.get(language, "#a855f7")
         safe_language = xml_utils.escape(language)
 
         elements.extend([
             f'<text x="24" y="{y}" fill="{TEXT}" '
-            f'font-size="13" font-family="Arial">'
+            f'font-size="8" font-family="Arial">'
             f'{safe_language}</text>',
 
             f'<text x="496" y="{y}" fill="{TEXT}" '
-            f'font-size="12" text-anchor="end" '
+            f'font-size="8" text-anchor="end" '
             f'font-family="Arial">{percentage:.1f}%</text>',
 
-            f'<rect x="24" y="{y + 10}" width="472" height="8" '
+            f'<rect x="24" y="{y + 10}" width="472" height="6" '
             f'rx="4" fill="#251b35"/>',
 
             f'<rect x="24" y="{y + 10}" '
