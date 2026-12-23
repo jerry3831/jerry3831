@@ -75,7 +75,6 @@ I'm a **data scientist** and **software developer** based in Malawi, passionate 
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=jerry3831&bg_color=0d0a14&color=e9d5ff&line=a855f7&point=c084fc&area=true&area_color=581c87&hide_border=true&radius=8" width="100%" alt="" />
 </a>
 
-<br/>
 
 <!-- Side-by-Side Stats & Streak -->
 <a href="https://github.com/jerry3831">
