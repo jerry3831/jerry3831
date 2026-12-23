@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1025,50:4c1d95,100:7c3aed&height=180&section=header&text=Hi,%20I'm%20Jerry%20Nkosi&fontSize=42&fontColor=f3e8ff&animation=fadeIn&fontAlignY=38&desc=Data%20Scientist%20|%20AI%20Engineer%20|%20Full-Stack%20Developer&descAlignY=58&descSize=16" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1025,50:4c1d95,100:7c3aed&height=180&section=header&text=Hi,%20I'm%20Jerry%20Nkosi&fontSize=42&fontColor=f3e8ff&animation=fadeIn&fontAlignY=38&desc=Data%20Scientist%20|%20AI%20Engineer%20|%20Software%20Developer&descAlignY=58&descSize=16" width="100%" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=C084FC&center=true&vCenter=true&width=600&lines=Building+AI+%26+Data-Driven+Solutions+from+Malawi;Machine+Learning+%7C+Computer+Vision+%7C+Simulation;Full-Stack+Web+Apps+with+Laravel%2C+Vue+%26+FastAPI)](https://git.io/typing-svg)
 
@@ -19,9 +19,9 @@
 I'm a **data scientist** and **software developer** based in Malawi, passionate about leveraging **machine learning**, **artificial intelligence**, and **mathematical computing** to solve real-world problems.
 
 - **AI & Machine Learning:** Deep expertise in ML pipelines, computer vision, neural networks, and predictive modeling
-- **Full-Stack Development:** Building scalable web and mobile applications with Laravel, Vue, FastAPI, and Flutter
-- **Data Analytics & Simulation:** Turning raw data into actionable insights using Python, R, PostgreSQL, and discrete-event simulation
-- **Continuous Growth:** Actively exploring open-source tools, clean software architecture, and applied research
+- **Software Development:** Building scalable web and mobile applications with Laravel, Vue, Javascript, and Flutter
+- **Data Analytics:** Turning raw data into actionable insights using Python, R, PostgreSQL
+- **Learning:** Currently exploring Natural Language Processing, systems programming, and Applied research
 
 ---
 
@@ -39,12 +39,12 @@ I'm a **data scientist** and **software developer** based in Malawi, passionate 
 ![Pandas](https://img.shields.io/badge/Pandas-1a1025?style=for-the-badge&logo=pandas&logoColor=c084fc)
 ![R](https://img.shields.io/badge/R-1a1025?style=for-the-badge&logo=r&logoColor=c084fc)
 
-**Web, Mobile & Backend**
+**Software Devlopment**
 
 ![PHP](https://img.shields.io/badge/PHP-1a1025?style=for-the-badge&logo=php&logoColor=a855f7)
 ![Laravel](https://img.shields.io/badge/Laravel-1a1025?style=for-the-badge&logo=laravel&logoColor=a855f7)
 ![Vue.js](https://img.shields.io/badge/Vue.js-1a1025?style=for-the-badge&logo=vuedotjs&logoColor=a855f7)
-![TypeScript](https://img.shields.io/badge/TypeScript-1a1025?style=for-the-badge&logo=typescript&logoColor=a855f7)
+![Electron.js](https://img.shields.io/badge/Electron.js-1a1025?style=for-the-badge&logo=electron&logoColor=a855f7)
 ![FastAPI](https://img.shields.io/badge/FastAPI-1a1025?style=for-the-badge&logo=fastapi&logoColor=a855f7)
 ![Dart](https://img.shields.io/badge/Dart-1a1025?style=for-the-badge&logo=dart&logoColor=a855f7)
 ![Flutter](https://img.shields.io/badge/Flutter-1a1025?style=for-the-badge&logo=flutter&logoColor=a855f7)
@@ -72,7 +72,7 @@ I'm a **data scientist** and **software developer** based in Malawi, passionate 
 
 <!-- Dark Background + Purple Palette Activity Graph -->
 <a href="https://github.com/jerry3831">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=jerry3831&bg_color=0d0a14&color=e9d5ff&line=a855f7&point=c084fc&area=true&area_color=581c87&hide_border=true&radius=8" width="100%" alt="Jerry's GitHub Activity Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=jerry3831&bg_color=0d0a14&color=e9d5ff&line=a855f7&point=c084fc&area=true&area_color=581c87&hide_border=true&radius=8" width="100%" alt="" />
 </a>
 
 <br/>
@@ -104,7 +104,7 @@ I'm a **data scientist** and **software developer** based in Malawi, passionate 
 
 ## Interests & Focus Areas
 
-- **Machine Learning & Deep Learning** — Neural networks, computer vision, and explainable AI
+- **Machine Learning & AI** — Neural networks, computer vision, and game AI
 - **Predictive Modeling** — Classification, regression, and time-series forecasting
 - **Data-Driven Applications** — Turning analytical models into clean, usable software
 
