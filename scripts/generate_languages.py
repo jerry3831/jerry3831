@@ -143,7 +143,7 @@ def generate_svg(totals, repository_count):
         f'viewBox="0 0 {width} {height}">',
         f'<rect width="100%" height="100%" rx="12" fill="{BACKGROUND}"/>',
         f'<text x="24" y="34" fill="{ACCENT}" '
-        f'font-size="12" font-weight="bold" '
+        f'font-size="9" font-weight="bold" '
         f'font-family="Arial">Top Languages</text>',
         f'<text x="24" y="56" fill="{MUTED}" '
         f'font-size="8" font-family="Arial"></text>'
