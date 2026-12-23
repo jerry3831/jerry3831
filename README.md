@@ -98,8 +98,7 @@ I'm a **data scientist** and **software developer** based in Malawi, passionate 
 
 ## Contribution Grid (Purple Dark Theme)
 
-<!-- Once you add the GitHub Action below, uncomment this line: -->
-<!-- ![Purple Contribution Graph](https://raw.githubusercontent.com/jerry3831/jerry3831/output/github-contribution-grid-snake-dark.svg) -->
+![Purple Contribution Graph](https://raw.githubusercontent.com/jerry3831/jerry3831/output/github-contribution-grid-snake-dark.svg)
 
 ---
 
