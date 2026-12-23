@@ -165,7 +165,7 @@ def generate_svg(totals, repository_count):
             f'font-size="8" text-anchor="end" '
             f'font-family="Arial">{percentage:.1f}%</text>',
 
-            f'<rect x="24" y="{y + 10}" width="472" height="6" '
+            f'<rect x="24" y="{y + 10}" width="472" height="3" '
             f'rx="4" fill="#251b35"/>',
 
             f'<rect x="24" y="{y + 10}" '
