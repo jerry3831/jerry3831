@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="489" viewBox="0 0 520 489">
+<rect width="100%" height="100%" rx="12" fill="#0d0a14"/>
+<text x="24" y="34" fill="#c084fc" font-size="19" font-weight="bold" font-family="Arial">Top Languages</text>
+<text x="24" y="56" fill="#a78bfa" font-size="10" font-family="Arial">21 repositories analyzed</text>
+<text x="24" y="91" fill="#e9d5ff" font-size="13" font-family="Arial">Jupyter Notebook</text>
+<text x="496" y="91" fill="#e9d5ff" font-size="12" text-anchor="end" font-family="Arial">45.6%</text>
+<rect x="24" y="101" width="472" height="8" rx="4" fill="#251b35"/>
+<rect x="24" y="101" width="215.46" height="8" rx="4" fill="#DA5B0B"/>
+<text x="24" y="139" fill="#e9d5ff" font-size="13" font-family="Arial">PHP</text>
+<text x="496" y="139" fill="#e9d5ff" font-size="12" text-anchor="end" font-family="Arial">15.6%</text>
+<rect x="24" y="149" width="472" height="8" rx="4" fill="#251b35"/>
+<rect x="24" y="149" width="73.55" height="8" rx="4" fill="#777BB4"/>
+<text x="24" y="187" fill="#e9d5ff" font-size="13" font-family="Arial">Blade</text>
+<text x="496" y="187" fill="#e9d5ff" font-size="12" text-anchor="end" font-family="Arial">13.2%</text>
+<rect x="24" y="197" width="472" height="8" rx="4" fill="#251b35"/>
+<rect x="24" y="197" width="62.13" height="8" rx="4" fill="#a855f7"/>
+<text x="24" y="235" fill="#e9d5ff" font-size="13" font-family="Arial">Dart</text>
+<text x="496" y="235" fill="#e9d5ff" font-size="12" text-anchor="end" font-family="Arial">9.6%</text>
+<rect x="24" y="245" width="472" height="8" rx="4" fill="#251b35"/>
+<rect x="24" y="245" width="45.10" height="8" rx="4" fill="#00B4AB"/>
+<text x="24" y="283" fill="#e9d5ff" font-size="13" font-family="Arial">TypeScript</text>
+<text x="496" y="283" fill="#e9d5ff" font-size="12" text-anchor="end" font-family="Arial">8.5%</text>
+<rect x="24" y="293" width="472" height="8" rx="4" fill="#251b35"/>
+<rect x="24" y="293" width="40.15" height="8" rx="4" fill="#3178C6"/>
+<text x="24" y="331" fill="#e9d5ff" font-size="13" font-family="Arial">Vue</text>
+<text x="496" y="331" fill="#e9d5ff" font-size="12" text-anchor="end" font-family="Arial">3.2%</text>
+<rect x="24" y="341" width="472" height="8" rx="4" fill="#251b35"/>
+<rect x="24" y="341" width="15.31" height="8" rx="4" fill="#41B883"/>
+<text x="24" y="379" fill="#e9d5ff" font-size="13" font-family="Arial">Python</text>
+<text x="496" y="379" fill="#e9d5ff" font-size="12" text-anchor="end" font-family="Arial">1.8%</text>
+<rect x="24" y="389" width="472" height="8" rx="4" fill="#251b35"/>
+<rect x="24" y="389" width="8.37" height="8" rx="4" fill="#3572A5"/>
+<text x="24" y="427" fill="#e9d5ff" font-size="13" font-family="Arial">C++</text>
+<text x="496" y="427" fill="#e9d5ff" font-size="12" text-anchor="end" font-family="Arial">0.7%</text>
+<rect x="24" y="437" width="472" height="8" rx="4" fill="#251b35"/>
+<rect x="24" y="437" width="3.33" height="8" rx="4" fill="#F34B7D"/>
+</svg>
