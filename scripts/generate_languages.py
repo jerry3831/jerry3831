@@ -135,7 +135,7 @@ def generate_svg(totals, repository_count):
     total_bytes = sum(totals.values())
 
     width = 520
-    row_height = 30
+    row_height = 48
     height = 105 + len(ranked) * row_height
 
     elements = [
