@@ -61,15 +61,14 @@ def github_get(endpoint):
         return json.loads(response.read())
 
 
-def get_repositories():
-    """Retrieve all repositories owned by the authenticated user."""
 
+def get_repositories():
     repositories = []
     page = 1
 
     while True:
         query = urllib.parse.urlencode({
-            "visibility": "all",
+            "visibility": "private",
             "affiliation": "owner",
             "per_page": 100,
             "page": page,
@@ -89,17 +88,16 @@ def get_repositories():
 
         page += 1
 
-    # Keep repositories belonging to the specified account.
     repositories = [
         repo for repo in repositories
         if repo["owner"]["login"].lower() == USERNAME.lower()
+        and repo["private"] is True
         and repo["full_name"] not in EXCLUDED_REPOS
         and not (EXCLUDE_FORKS and repo["fork"])
     ]
 
     return repositories
-
-
+    
 def collect_languages(repositories):
     totals = {}
     included_repos = 0
@@ -137,7 +135,7 @@ def generate_svg(totals, repository_count):
     total_bytes = sum(totals.values())
 
     width = 520
-    row_height = 48
+    row_height = 30
     height = 105 + len(ranked) * row_height
 
     elements = [
@@ -149,8 +147,7 @@ def generate_svg(totals, repository_count):
         f'font-size="19" font-weight="bold" '
         f'font-family="Arial">Top Languages</text>',
         f'<text x="24" y="56" fill="{MUTED}" '
-        f'font-size="10" font-family="Arial">'
-        f'{repository_count} repositories analyzed</text>'
+        f'font-size="8" font-family="Arial">'
     ]
 
     for index, (language, byte_count) in enumerate(ranked):
